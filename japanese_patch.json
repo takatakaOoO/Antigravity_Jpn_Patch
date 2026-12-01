@@ -409,7 +409,6 @@
     "Confirm Quit": "終了の確認",
     "Are you sure you want to quit?": "本当に終了しますか？",
     "There may be agents or background tasks running.": "実行中のエージェントまたはバックグラウンドタスクが存在する可能性があります。",
-    "Open workspace": "ワークスペースを開く",
     "Open workspaces": "ワークスペースを開く",
     "Keep the app accessible from the menu bar and running in the background when all windows are closed.": "すべてのウィンドウを閉じた場合でも、メニューバーからアプリにアクセスできるようにし、バックグラウンドで実行し続けます。",
     "Try Remote Control": "リモートコントロールをお試しください",
@@ -429,7 +428,82 @@
     "Controls the actions the agent can take.": "エージェントが実行できるアクションを制御します。",
     "Full machine": "フルマシン",
     "Learn more about Full machine": "フルマシンの詳細",
-    "Learn more about Full Machine": "フルマシンの詳細"
+    "Learn more about Full Machine": "フルマシンの詳細",
+    "Built-in Browser": "内蔵ブラウザ",
+    "Configure link opening and built-in browser preferences.": "リンクの開き方と内蔵ブラウザの設定を行います。",
+    "Open Links In": "リンクを開く場所",
+    "Choose where links open by default when clicked.": "リンクをクリックしたときに既定で開く場所を選択します。",
+    "External Browser": "外部ブラウザ",
+    "Manage your notification preferences.": "通知の設定を管理します。",
+    "Enable Notifications for Agent": "エージェントの通知を有効化",
+    "Show system notifications when your action is needed or the agent finishes.": "ユーザーの対応が必要な場合やエージェントの処理が完了したときにシステム通知を表示します。",
+    "Sound": "サウンド",
+    "Enable Sounds for Agent": "エージェントのサウンドを有効化",
+    "Play a sound when your action is needed or the agent finishes.": "ユーザーの対応が必要な場合やエージェントの処理が完了したときに効果音を再生します。",
+    "Volume": "音量",
+    "Set the volume of agent sounds.": "エージェントの効果音の音量を設定します。",
+    "The breakdown below shows token usage from customizations like rules, skills, and MCP. If a budget is exceeded, large rules are demoted to path pointers and large customizations are excluded automatically.": "以下の内訳は、ルール、スキル、MCPなどのカスタマイズによるトークン使用量を示しています。上限を超えた場合、サイズの大きいルールはパス参照へ降格され、サイズの大きいカスタマイズは自動的に除外されます。",
+    "Customization token budget exceeded. Large customizations are excluded from context.": "カスタマイズのトークン上限を超過しました。サイズの大きいカスタマイズはコンテキストから除外されます。",
+    "Weekly Limit Remaining": "週間制限の残量",
+    "Five Hour Limit Remaining": "5時間制限の残量",
+    "Gemini 4 Argon Weekly Limit": "Gemini 4 Argon 週間制限",
+    "Configure what the agent can do in local and remote conversations.": "ローカルおよびリモートの会話でエージェントが実行できる操作を設定します。",
+    "This Computer": "このコンピューター",
+    "Remote": "リモート",
+    "Controls permissions for remote conversations.": "リモート会話の権限を制御します。",
+    "Advanced": "高度な設定",
+    "Every command requires approval.": "すべてのコマンドで承認が必要です。",
+    "Ask before sensitive operations.": "重要な操作の前に確認します。",
+    "Auto (Preview)": "自動 (プレビュー)",
+    "Automatically decide if commands run.": "コマンドを実行するかどうかを自動的に判断します。",
+    "Run all commands without restrictions.": "制限なしですべてのコマンドを実行します。",
+    "Plan Review Policy": "計画レビューポリシー",
+    "Whether the agent asks you to review its documents.": "エージェントがドキュメントのレビューをユーザーに求めるかどうかを設定します。",
+    "Type / and select plan to have the agent generate a plan.": "「/」を入力して「plan」を選択すると、エージェントが計画を生成します。",
+    "Models & Usage": "モデルと使用量",
+    "Manage your model quota and credits.": "モデルの利用枠とクレジットを管理します。",
+    "Your Plan: Google AI Pro": "現在のプラン: Google AI Pro",
+    "Your Plan: Google AI Ultra": "現在のプラン: Google AI Ultra",
+    "You can upgrade to a Google AI Ultra plan to receive higher rate limits.": "Google AI Ultra プランにアップグレードすると、より高いレート制限を利用できます。",
+    "Orchestrator Settings": "オーケストレーター設定",
+    "Choose the models Orchestrator uses. A larger, smarter orchestrator model with a faster, cheaper executor gives high quality for fewer tokens.": "オーケストレーターが使用するモデルを選択します。より大規模で賢いオーケストレーターモデルと、より高速で低コストなエグゼキューターを組み合わせることで、少ないトークンで高品質な結果が得られます。",
+    "Orchestrator Model": "オーケストレーターモデル",
+    "Plans the work, makes design decisions, and reviews the result. Pick a top-tier model. You can also pick one per conversation from the Orchestrator row in the model menu.": "作業の計画、設計の判断、結果のレビューを行います。最上位モデルを選択してください。モデルメニューの Orchestrator 行から会話ごとに選択することもできます。",
+    "Executor Model": "エグゼキューターモデル",
+    "Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.": "計画を実行します（検索、編集、ビルド、テストなど）。より高速で低コストなモデルを選択してください。",
+    "Interface Layout": "インターフェースレイアウト",
+    "Knowledge Work": "ナレッジワーク",
+    "Simplified interface for research, writing, and everyday tasks.": "調査、執筆、日常的なタスク向けのシンプルなインターフェースです。",
+    "Software Engineering": "ソフトウェアエンジニアリング",
+    "Full interface for coding, developer tools, and managing agents.": "コーディング、開発者ツール、エージェント管理向けのフルインターフェースです。",
+    "Permission preset": "権限プリセット",
+    "Tool permissions": "ツール権限",
+    "Network access rules": "ネットワークアクセスルール",
+    "Input Box": "入力ボックス",
+    "Interrupt the agent and send immediately.": "エージェントを中断して即座に送信します。",
+    "Queued messages": "キューに入ったメッセージ",
+    "Queue": "キューに追加",
+    "Send message": "メッセージ送信",
+    "Choose which key sends a message in the chat composer.": "チャット入力欄でメッセージを送信するキーを選択します。",
+    "Voice mode": "音声モード",
+    "Voice": "音声",
+    "The voice used in Voice mode. Powered by Gemini Live.": "音声モードで使用される声です。Gemini Live により提供されます。",
+    "Change": "変更",
+    "Microphone": "マイク",
+    "Input device for voice mode and dictation.": "音声モードおよび音声入力で使用する入力デバイスです。",
+    "System default": "システム既定",
+    "How loud Antigravity's voice is.": "Antigravity の音声の音量を調整します。",
+    "Configure built-in browser, link opening, and browser subagent preferences.": "内蔵ブラウザ、リンクの開き方、およびブラウザサブエージェントの設定を行います。",
+    "Open links in": "リンクを開く場所",
+    "Download location": "ダウンロード先",
+    "Folder where files downloaded in the built-in browser are saved.": "内蔵ブラウザでダウンロードしたファイルが保存されるフォルダです。",
+    "Change...": "変更...",
+    "Browsing history": "閲覧履歴",
+    "Clear visited URLs and autocomplete suggestions from the built-in browser.": "内蔵ブラウザの訪問済み URL とオートコンプリート候補を消去します。",
+    "Clear": "消去",
+    "Browser Subagent": "ブラウザサブエージェント",
+    "Browser actuation rules": "ブラウザ操作ルール",
+    "Configure allowed and denied URLs for the browser subagent. It runs in the built-in browser, so no separate browser install is needed.": "ブラウザサブエージェントに許可および拒否する URL を設定します。内蔵ブラウザ上で動作するため、別途ブラウザをインストールする必要はありません。"
   },
   "MCP_DESCRIPTIONS": [
     {
@@ -1063,6 +1137,266 @@
     {
       "prefix": "Modify permissions for file, terminal, and MCP tools.",
       "translation": "ファイル、ターミナル、およびMCPツールの権限を変更します。"
+    },
+    {
+      "prefix": "Core tools and knowledge required to develop for Android.",
+      "translation": "Android 開発に必要なコアツールとナレッジを提供します。"
+    },
+    {
+      "prefix": "This plugin provides a specialized suite of skills for data engineers and database practitioners working on Google Cloud.",
+      "translation": "Google Cloud 上で作業するデータエンジニアやデータベース担当者向けに特化したスキル群を提供するプラグインです。データ基盤の構築や分析を支援するエキスパートアシスタントとして機能します。"
+    },
+    {
+      "prefix": "Official plugin for Dart and Flutter that installs Flutter/Dart Skills, Rules, Custom Agents, and Dart MCP server",
+      "translation": "Flutter/Dart のスキル、ルール、カスタムエージェント、および Dart MCP サーバーをインストールする公式プラグインです。モバイル、デスクトップ、ウェブ向けのネイティブコンパイルされた美しいアプリケーションの構築を支援します。"
+    },
+    {
+      "prefix": "Integration skill and tools for Google Maps Platform APIs",
+      "translation": "Google Maps Platform API のための統合スキルおよびツール群です。"
+    },
+    {
+      "prefix": "Audits Flutter code for accessibility (a11y). Invoke this agent when you need to review an application, pull request, or specific widget",
+      "translation": "Flutter コードのアクセシビリティ（a11y）を監査します。アプリケーション、プルリクエスト、または特定のウィジェットのアクセシビリティ問題や WCAG 準拠状況をレビューする際に呼び出します。"
+    },
+    {
+      "prefix": "Constructs deep-links and URLs for the AlphaGenome Atlas website.",
+      "translation": "AlphaGenome Atlas ウェブサイト向けのディープリンクおよびURLを生成します。単一変異探索リンクやゲノム遺伝子座ビューの作成をサポートします。"
+    },
+    {
+      "prefix": "Provides an end-to-end journey for authoring a BigQuery property graph from your tables",
+      "translation": "テーブルやモデル図（ER図、オントロジー、セマンティックモデル）からBigQueryプロパティグラフを作成するための包括的な手順（データセット探索、候補関係の検証、DDL生成など）を提供します。"
+    },
+    {
+      "prefix": "Provides guidelines and best practices for querying BigQuery property graphs and semantic graphs:",
+      "translation": "ネイティブGQL（Graph Query Language）のパターンマッチング、マルチホップ・可変長パス、集計など、BigQueryプロパティグラフおよびセマンティックグラフをクエリするためのガイドラインとベストプラクティスを提供します。"
+    },
+    {
+      "prefix": "Provides data-retrieval best practices, tool selection guidance, and performant SQL query syntax for BigQuery telemetry",
+      "translation": "INFORMATION_SCHEMA、Cloud Monitoring、REST APIにわたるBigQueryテレメトリのデータ取得ベストプラクティス、ツール選定ガイダンス、高パフォーマンスなSQL構文を提供します。"
+    },
+    {
+      "prefix": "Provides workflows to optimize BigQuery environments (capacity planning, editions), storage assets",
+      "translation": "BigQuery環境（容量計画、エディション）、ストレージ資産（パーティショニング、クラスタリング、ライフサイクル、課金モデル）、およびSQLクエリを最適化するためのワークフローを提供します。"
+    },
+    {
+      "prefix": "Provides diagnostic workflows and step-by-step root-cause analysis procedures for actively broken, failing, or slow BigQuery jobs",
+      "translation": "エラーや遅延が発生しているBigQueryジョブ、実行グラフやクエリプランのボトルネック、システムパフォーマンスの問題に対する診断ワークフローと根本原因分析手順を提供します。"
+    },
+    {
+      "prefix": "Provisions instances and tables, designs performant schemas, and queries data in Bigtable.",
+      "translation": "Bigtableのインスタンスやテーブルのプロビジョニング、高パフォーマンスなスキーマ設計、データのクエリを行います。行キーの設計やカラムファミリの設定などに使用します。"
+    },
+    {
+      "prefix": "Interactive 3D biomolecular structure viewer via Mol*.",
+      "translation": "Mol* によるインタラクティブな3D生体分子構造ビューアです。ローカルファイル（.cif, .mmcif, .pdb）やアーティファクトから3D分子構造を描画し、3D注釈やハイライトを管理します。"
+    },
+    {
+      "prefix": "Score, annotate, and analyze the functional impact of genetic variants using AlphaGenome Variant Impact",
+      "translation": "AlphaGenome Variant Impact (AVI) スコアを使用して、遺伝子変異の機能的影響のスコアリング、アノテーション、および分析を行います。"
+    },
+    {
+      "prefix": "Instructions for working with the Android Device Hub sidecar, which lists, starts, stops, creates and removes Android Virtual Devices",
+      "translation": "Android Virtual Device (AVD) の作成・起動・停止・削除や、adb 接続された実機の管理、画面ミラーリングと操作を行う Android Device Hub サイドカーの操作手順です。"
+    },
+    {
+      "prefix": "Interactive guide to design and create a scheduled background automation. Use this skill when the user wants to create an automated or recurring scheduled task",
+      "translation": "バックグラウンドで実行される定期的な自動化タスクを設計・作成するための対話型ガイドです。「毎朝メールを要約する」などの自動タスクを作成する際に使用します。"
+    },
+    {
+      "prefix": "Generates Python code using BigQuery DataFrames (BigFrames). Use by default for any Python data task involving BigQuery",
+      "translation": "BigQuery DataFrames (BigFrames) を使用した Python コードを生成します。データ処理、分析、機械学習など、BigQuery を扱う Python データタスクで既定として使用します。"
+    },
+    {
+      "prefix": "Guides users through discovering their database requirements, recommends a Google Cloud database product or migration destination",
+      "translation": "データベースの要件定義をガイドし、要件マトリクスに基づいて最適な Google Cloud データベース製品や移行先を提案してデータベースの作成を支援します。"
+    },
+    {
+      "prefix": "Instructions for the Android Compose Preview sidecar, which renders Jetpack Compose @Preview functions",
+      "translation": "Jetpack Compose の @Preview 関数をレンダリングし、Android Compose Preview ペインに表示するサイドカーの操作手順です。UI 変更の確認などに使用します。"
+    },
+    {
+      "prefix": "Configures (or reconfigures) the Google Cloud Data Agent Kit (DAK) plugin by checking gcloud and ADC credentials",
+      "translation": "gcloud や ADC 認証情報を確認し、GCP プロジェクト ID、リージョン、サービスを収集して DAK プラグインを設定（または再設定）します。"
+    },
+    {
+      "prefix": "Architectural patterns, entrypoint structure, exit codes, stream routing, and subprocess spawning for Dart command-line interface",
+      "translation": "Dart CLI アプリケーションのアーキテクチャパターン、エントリポイント構造、終了コード、ストリームルーティング、およびサブプロセス起動に関するガイドです。"
+    },
+    {
+      "prefix": "How to inject external code examples into Dartdoc using the {@example} directive",
+      "translation": "{@example} ディレクティブを使用して外部コード例を Dartdoc に挿入する方法や、#hide、#region タグによるフィルタリング方法を提供します。"
+    },
+    {
+      "prefix": "Cross-platform file and directory path manipulation, segment splitting, extension extraction, and context conversion using",
+      "translation": "package:path および package:file を使用した、クロスプラットフォームなファイル・ディレクトリパスの操作、セグメント分割、拡張子抽出、コンテキスト変換を行います。"
+    },
+    {
+      "prefix": "Applies Dart 3 pattern matching, switch expressions, and destructuring idiomatically to validate data schemas",
+      "translation": "Dart 3 のパターンマッチング、switch 式、および分割代入を慣用的に適用し、データスキーマの検証や代数的データ型の処理、制御フローの分解を行います。"
+    },
+    {
+      "prefix": "Rules and formatting guidelines for writing Dart /// API documentation and doc comments.",
+      "translation": "Dart の /// API ドキュメントおよびドキュメントコメントを作成するためのルールとフォーマットガイドラインです。Effective Dart の指針に沿って記述します。"
+    },
+    {
+      "prefix": "Guides the authoring and validation of Apache Airflow DAGs for Managed Service for Apache Airflow (MSAA; formerly Cloud Composer).",
+      "translation": "Managed Service for Apache Airflow (MSAA / 旧 Cloud Composer) 向けの Apache Airflow DAG の作成と検証をガイドします。環境コンテキストの検出や Airflow 2/3 互換性をカバーします。"
+    },
+    {
+      "prefix": "Provides recommendations and best practices for creating, configuring, tuning and optimizing Managed Service for Apache Airflow (MSAA, Cloud Composer) environments.",
+      "translation": "Managed Service for Apache Airflow (MSAA / Cloud Composer) 環境の作成、構成、チューニング、最適化に関する推奨事項とベストプラクティスを提供します。"
+    },
+    {
+      "prefix": "Upgrades Spark workloads on Google Cloud Managed Service for Apache Spark (formerly known as Dataproc)",
+      "translation": "Google Cloud Managed Service for Apache Spark (旧 Dataproc) クラスターおよび Serverless 上の Spark ワークロードを新しいイメージまたはランタイムバージョンにアップグレードします。"
+    },
+    {
+      "prefix": "Authors, optimizes, and runs PySpark and Spark code on Google Cloud Managed Spark (Dataproc Serverless, clusters, and Spark Connect).",
+      "translation": "Google Cloud Managed Spark (Dataproc Serverless、クラスター、Spark Connect) 上で PySpark および Spark コードを作成、最適化、実行します。"
+    },
+    {
+      "prefix": "Monitors, inventories, and assesses Google Cloud Managed Service for Apache Spark (Dataproc Serverless and Dataproc on Compute Engine)",
+      "translation": "Google Cloud Managed Service for Apache Spark (Dataproc Serverless および GCE 上の Dataproc) 環境、クラスター、バッチ、ジョブ、セッション、メトリクス、ログ、コストを監視・評価します。"
+    },
+    {
+      "prefix": "Provides expert guidance for troubleshooting Google Cloud Spark and Dataproc workloads (Dataproc Serverless batches and standard Dataproc clusters)",
+      "translation": "Google Cloud Spark および Dataproc ワークロード（Dataproc Serverless バッチや標準 Dataproc クラスター）のトラブルシューティングや、イベントログ・ドライバ出力の調査を行う専門ガイドです。"
+    },
+    {
+      "prefix": "Assesses the security posture of Google Cloud Storage (GCS) buckets and projects. Grounds every finding in gathered telemetry",
+      "translation": "Google Cloud Storage (GCS) バケットおよびプロジェクトのセキュリティ体制を評価します。収集されたテレメトリに基づき、公開アクセスや過剰な権限などのセキュリティリスクを診断します。"
+    },
+    {
+      "prefix": "Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API",
+      "translation": "Gemini Live API を使用したリアルタイム双方向ストリーミングアプリケーションの構築や、レガシー Live モデルから Gemini Live への移行時に使用します。音声/動画/テキストのストリーミングをカバーします。"
+    },
+    {
+      "prefix": "Stores, retrieves, and manages data as objects in Cloud Storage on Google Cloud",
+      "translation": "Google Cloud 上の Cloud Storage（通称 GCS）バケット内のオブジェクトとしてデータを保存、取得、管理します。Cloud Storage の操作や Storage MCP サーバーの設定時に使用します。"
+    },
+    {
+      "prefix": "Creates Cloud Storage (Google Cloud Storage, or GCS) buckets. Analyzes the workload",
+      "translation": "Cloud Storage（GCS）バケットを作成します。ワークロード（機密データ、メディア配信、データ取り込み、ウェブホスティング、アーカイブ、バックアップ、ロギング、分析、AI/MLなど）を分析し最適な構成を設計します。"
+    },
+    {
+      "prefix": "Mounts Cloud Storage buckets as a POSIX file system with Cloud Storage FUSE (gcsfuse).",
+      "translation": "Cloud Storage FUSE（gcsfuse）を使用して Cloud Storage バケットを POSIX ファイルシステムとしてマウントします。gcsfuse の操作や、FUSE、gs:// 直接読み取り、Filestore 等の使い分け判断に使用します。"
+    },
+    {
+      "prefix": "How to manage and create plugins — namespaced bundles of skills, agents, rules, MCP servers and hooks",
+      "translation": "プラグイン（スキル、エージェント、ルール、MCPサーバー、フックを単一単位として管理するバンドル）の管理と作成方法です。プラグインの有効化、無効化、インストール、作成を行う際に使用します。"
+    },
+    {
+      "prefix": "Mandatory Step 0 pre-flight check for regional Google Cloud MCP servers (e.g. Dataproc)",
+      "translation": "リージョン指定が必要な Google Cloud MCP サーバー（Dataproc など）を使用する前の必須の事前確認（ステップ0）です。Dataproc クラスタや Spark と対話する際に使用します。"
+    },
+    {
+      "prefix": "How to write and run a dynamic workflow script",
+      "translation": "run_workflow ツールを使用した動的ワークフロースクリプト（複数のエージェントを連携させる Python スクリプト）の作成と実行方法です。タスクを複数の工程に分割する際に使用します。"
+    },
+    {
+      "prefix": "Guides the process of analyzing, mapping, and documenting transformations between source and target schemas",
+      "translation": "任意のデータベースやデータプラットフォーム間におけるソースとターゲットのスキーマ分析、マッピング、変換定義の作成プロセスをガイドします。"
+    },
+    {
+      "prefix": "Discover UI plugin panels relevant to the current task and surface a one-click pill in chat",
+      "translation": "現在のタスクに関連する UI プラグインパネルを検出し、サイドパネルで開くためのワンクリックリンクをチャット上に提示します。"
+    },
+    {
+      "prefix": "Co-folds protein-ligand, protein-DNA/RNA, and covalent inhibitor complexes:",
+      "translation": "タンパク質-リガンド、タンパク質-DNA/RNA、共有結合阻害剤複合体の共フォールディングを行います。AlphaFold 3 JSON や Boltz-2 YAML の準備、3D相互作用フィンガープリント計算などを支援します。"
+    },
+    {
+      "prefix": "Computes RDKit physicochemical descriptors (MW, cLogP, TPSA, CNS MPO, SA score),",
+      "translation": "RDKit の物理化学記述子（MW, cLogP, TPSA, CNS MPO, SAスコア）、PAINS/Brenk 構造アラート、pH 7.4 イオン化、コンジェネリックシリーズのキュレーションなどを計算します。"
+    },
+    {
+      "prefix": "Extracts and curates validated chemical structures from patents, literature, synthesis procedures,",
+      "translation": "特許、文献、合成手順、マルクーシュ構造/R基テーブルから検証済みの化学構造を抽出しキュレーションします。OPSIN や PubChem による IUPAC 名解決、Google Patents 取得などに対応します。"
+    },
+    {
+      "prefix": "Trains, benchmarks, and evaluates predictive SAR and QSAR/ADMET models for chemical series:",
+      "translation": "化学シリーズの予測 SAR および QSAR/ADMET モデルを学習・ベンチマーク・評価します。小規模N正則化回帰、ネスト交差検証、スキャフォールド分割などをサポートします。"
+    },
+    {
+      "prefix": "Simulates 3D molecular physics, conformer ensembles, and CADD workflows:",
+      "translation": "3D分子物理、配座アンサンブル、CADD ワークフローをシミュレートします。pH依存プロトン化、ETKDGv3 3D配座生成、AutoDock Vina ドッキング、OpenMM 分子動力学などを扱います。"
+    },
+    {
+      "prefix": "Proposes and models organic reactions, retrosynthesis, multi-step synthesis routes,",
+      "translation": "有機反応、逆合成、多段階合成経路、分子内環化、反応 SMARTS を提案・モデル化します。実験的前例の確認や原子保存・立体化学の検証、2D反応機構図の描画を行います。"
+    },
+    {
+      "prefix": "Authors, optimizes, and runs PySpark and Spark code on Google Cloud Managed Spark",
+      "translation": "Google Cloud Managed Spark（Dataproc Serverless、クラスタ、Spark Connect）上で PySpark および Spark コードを作成、最適化、実行します。"
+    },
+    {
+      "prefix": "Call the Gemini API from the shell with gemini-api. Use for media generation",
+      "translation": "シェルから gemini-api を使用して Gemini API を呼び出します。メディア生成（画像、音声合成、音楽、動画）、ファイルや YouTube の分析、文字起こし、Deep Research などに使用します。"
+    },
+    {
+      "prefix": "Build, package, and debug MCP Apps for Antigravity: MCP server tools whose results render as",
+      "translation": "Antigravity 向けの MCP Apps（会話内やサイドパネル等でインタラクティブUIとして結果を描画する MCP サーバーツール）の構築、パッケージ化、デバッグを行います。"
+    },
+    {
+      "prefix": "Migrates the user's MCP servers, skills, slash commands, subagents, and instruction files from other",
+      "translation": "他のコーディングエージェント（Claude Code、Codex、Cursor、Gemini CLI）から MCP サーバー、スキル、スラッシュコマンド、サブエージェント、指示ファイルを新しい Antigravity プラグインへ移行します。"
+    },
+    {
+      "prefix": "Antigravity for science highlights and an overview of the main science plugins.",
+      "translation": "Antigravity for Science のハイライトと主要サイエンスプラグインの概要を提供します。最新のサイエンス機能やリリース情報を確認する際に使用します。"
+    },
+    {
+      "prefix": "(Preview & Quota Heavy) Run a swarm: several agents working in parallel on one task,",
+      "translation": "（プレビュー・クォータ消費大）スウォームを実行します。複数のエージェントが共有メッセージボードを通じて連携し、1つのタスクを並列で処理します。"
+    },
+    {
+      "prefix": "ONLY for the native-swarm worker whose brief says it is the monitor.",
+      "translation": "ネイティブスウォームのモニター担当ワーカー専用です。タイマーによりスウォーム全体が停止していないか監視し、停滞しているメンバーに再開を促します。"
+    },
+    {
+      "prefix": "RDKit cheminformatics, reaction and property tools, plus ChEMBL and PubChem,",
+      "translation": "分子構造、物性、生物活性データを扱うための RDKit ケモインフォマティクス、反応・物性ツール、および ChEMBL・PubChem 連携ツール群です。"
+    },
+    {
+      "prefix": "Build applications and shell workflows with the Gemini Interactions API, Decisions API,",
+      "translation": "Gemini Interactions API、Decisions API、Live API、Gemini API CLI を使用して、テキスト・画像・動画・音声生成などのアプリケーションやシェルワークフローを構築します。"
+    },
+    {
+      "prefix": "AlphaGenome and major genetics databases to analyze DNA variants, gene regulation,",
+      "translation": "DNA変異、遺伝子制御、遺伝子と疾患の関連性を分析するための AlphaGenome および主要な遺伝学データベース連携プラグインです。"
+    },
+    {
+      "prefix": "Antigravity for science highlights, and an overview of the main science plugins.",
+      "translation": "Antigravity for Science のハイライトと主要なサイエンスプラグインの概要を提供します。"
+    },
+    {
+      "prefix": "Search scientific papers, clinical trials, FDA records, and historical texts.",
+      "translation": "科学論文、臨床試験、FDA記録、歴史的文献を検索するためのプラグインです。"
+    },
+    {
+      "prefix": "AlphaFold, 3D visualization tools, and protein databases to explore protein structures,",
+      "translation": "タンパク質の構造、配列、パスウェイ、薬物相互作用を探索するための AlphaFold、3D可視化ツール、タンパク質データベース連携プラグインです。"
+    },
+    {
+      "prefix": "Unlock the power of agent swarms.",
+      "translation": "エージェントスウォーム（複数エージェントの並列協調動作）の機能を有効化します。"
+    },
+    {
+      "prefix": "Manage local Antigravity conversations programmatically over HTTP+JSON:",
+      "translation": "HTTP+JSON を介してローカルの Antigravity 会話をプログラムから管理します。新規会話の作成、一覧取得、メタデータや実行状態の読み取り、名前変更、アーカイブ、削除などを行えます。"
+    },
+    {
+      "prefix": "Use this skill when building real-time interactive world generation and simulation apps with Genie 4",
+      "translation": "Live Interactions API（WebRTC または WebSocket 経由の interactions.connect）を使用して、Genie 4（models/genie-4）によるリアルタイムの対話型ワールド生成・シミュレーションアプリを構築する際に使用します。"
+    },
+    {
+      "prefix": "Generates 2D chemical structure depictions (PNG/SVG), interactive HTML compound grids,",
+      "translation": "ACS 1996 出版スタイルを使用して 2D 化学構造図（PNG/SVG）、対話型 HTML 化合物グリッド、スタンドアロン化学ビジュアライザー、ChemDraw 文書を生成し、IUPAC 命名や立体化学を検証します。"
+    },
+    {
+      "prefix": "ONLY for the coordinator of an active /swarm session. What the coordinator writes so the Swarm UI's",
+      "translation": "アクティブな /swarm セッションのコーディネーター専用です。Swarm UI の概要にスウォームの目標、作業グループ、スクリーンショットのタイムラインを表示するための記述手順を提供します。"
     }
   ]
 }
